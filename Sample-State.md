@@ -1,3 +1,4 @@
+```js
 {
   entities: {
     users: { 
@@ -39,3 +40,5 @@
   session: { currentUserId: 23 },
   errors: { login: ['Incorrect Username/Password'] }
 }
+
+```
